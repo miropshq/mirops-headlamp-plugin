@@ -24,7 +24,7 @@ export interface ActionResult {
   executedAt?: string;
 }
 
-// ─── Logical mirror sections (all omitempty in report.json) ──────────────────
+// ─── Logical mirror sections (all omitempty in the .mirops report) ──────────
 
 export type AddonStatus = 'compatible' | 'incompatible' | 'unknown';
 
