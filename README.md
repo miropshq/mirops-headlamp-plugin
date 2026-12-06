@@ -1,8 +1,10 @@
 # Mirops for Headlamp
 
-Explore live ClusterMirror state and review Kubernetes upgrade analyses where cluster operators already work. The Headlamp plugin presents current namespace risk, analysis decisions, readiness details, compatibility findings, and dependency graphs. It also surfaces the underlying cluster-scoped `ClusterMirror`, `UpgradeAnalysis`, and `RemediationPlan` resources through Kubernetes.
-
+[![Release](https://img.shields.io/github/v/release/miropshq/mirops-headlamp-plugin)](https://github.com/miropshq/mirops-headlamp-plugin/releases/latest)
 [![Artifact Hub](https://img.shields.io/endpoint?url=https://artifacthub.io/badge/repository/mirops)](https://artifacthub.io/packages/headlamp/mirops/mirops)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
+Explore live ClusterMirror state and review Kubernetes upgrade analyses where cluster operators already work. The Headlamp plugin presents current namespace risk, analysis decisions, readiness details, compatibility findings, and dependency graphs. It also surfaces the underlying cluster-scoped `ClusterMirror`, `UpgradeAnalysis`, and `RemediationPlan` resources through Kubernetes.
 
 A [Headlamp](https://headlamp.dev/) plugin (React + TypeScript) that visualizes the output of the
 **mirops** Kubernetes operator. Its core value is the part a terminal can't show: it **draws the
